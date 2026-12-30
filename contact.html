@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="fr">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <meta content="Contactez Atelier Nature." name="description"/>
+  <title>
+   Contact &mdash; Atelier Nature
+  </title>
+  <link href="vendor/bootstrap/bootstrap.min.css" rel="stylesheet"/>
+  <link href="assets/css/style.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <div class="topline">
+   Livraison offerte d&egrave;s 120 DT &middot; Des essentiels simples, inspir&eacute;s par la nature
+  </div>
+  <header class="site-header">
+   <nav class="navbar navbar-expand-lg">
+    <div class="container">
+     <a class="brand brand-lockup" href="index.html" aria-label="Atelier Nature, accueil">
+      <img src="assets/img/logo-botanique.png" alt="" class="brand-mark"/>
+      <span class="brand-name">atelier<span class="brand-dot">.</span>nature</span>
+     </a>
+     <input type="checkbox" id="navToggle" class="nav-check" aria-label="Ouvrir le menu"/>
+     <label class="navbar-toggler" for="navToggle"><span class="navbar-toggler-icon"></span></label>
+     <div class="collapse navbar-collapse" id="nav">
+      <ul class="navbar-nav ms-auto align-items-lg-center">
+       <li class="nav-item">
+        <a class="nav-link" href="index.html">
+         Accueil
+        </a>
+       </li>
+       <li class="nav-item">
+        <a class="nav-link" href="boutique.html">
+         La boutique
+        </a>
+       </li>
+       <li class="nav-item">
+        <a class="nav-link active" href="contact.html">
+         Contact
+        </a>
+       </li>
+       <li class="nav-item ms-lg-3">
+        <a class="btn btn-dark btn-sm nav-cta" href="boutique.html">
+         Voir la boutique
+        </a>
+       </li>
+      </ul>
+     </div>
+    </div>
+   </nav>
+  </header>
+  <main>
+   <section class="page-banner">
+    <div class="container">
+     <p class="eyebrow">
+      ON EST &Agrave; VOTRE &Eacute;COUTE
+     </p>
+     <h1>
+      Parlons de
+      <em>
+       vous.
+      </em>
+     </h1>
+     <p>
+      Une question sur un soin ou votre routine ? &Eacute;crivez-nous.
+     </p>
+    </div>
+   </section>
+   <section class="container contact-section">
+    <div class="row g-5">
+     <div class="col-lg-5">
+      <p class="eyebrow">
+       RESTONS EN CONTACT
+      </p>
+      <h2>
+       Un petit mot
+       <br/>
+       fait toujours plaisir.
+      </h2>
+      <p class="contact-text">
+       Notre &eacute;quipe est l&agrave; pour vous accompagner et vous aider &agrave; trouver les gestes qui vous correspondent.
+      </p>
+      <div class="contact-detail">
+       <span>
+        ✉
+       </span>
+       <div>
+        <small>
+         &Eacute;CRIVEZ-NOUS
+        </small>
+        <p>
+         bonjour@ateliernature.example
+        </p>
+       </div>
+      </div>
+      <div class="contact-detail">
+       <span>
+        ⌁
+       </span>
+       <div>
+        <small>
+         HORAIRES
+        </small>
+        <p>
+         Du lundi au vendredi &middot; 9h&ndash;17h
+        </p>
+       </div>
+      </div>
+      <div class="contact-detail">
+       <span>
+        &target;
+       </span>
+       <div>
+        <small>
+         LOCALISATION
+        </small>
+        <p>
+         Tunis, Tunisie
+        </p>
+       </div>
+      </div>
+     </div>
+     <div class="col-lg-7">
+      <form class="contact-form" action="contact.html#merci" method="get">
+       <div class="row g-3">
+        <div class="col-md-6">
+         <label class="form-label" for="name">
+          Votre nom
+         </label>
+         <input class="form-control" id="name" name="name" placeholder="Nom et pr&eacute;nom" required=""/>
+        </div>
+        <div class="col-md-6">
+         <label class="form-label" for="email">
+          Votre e-mail
+         </label>
+         <input class="form-control" id="email" name="email" placeholder="nom@exemple.com" required="" type="email"/>
+        </div>
+        <div class="col-12">
+         <label class="form-label" for="subject">
+          Sujet
+         </label>
+         <select class="form-select" id="subject" name="subject">
+          <option>
+           Question sur un produit
+          </option>
+          <option>
+           Conseil routine
+          </option>
+          <option>
+           Autre demande
+          </option>
+         </select>
+        </div>
+        <div class="col-12">
+         <label class="form-label" for="message">
+          Votre message
+         </label>
+         <textarea class="form-control" id="message" name="message" placeholder="&Eacute;crivez votre message ici..." required="" rows="5"></textarea>
+        </div>
+        <div class="col-12">
+         <button class="btn btn-dark rounded-pill px-4 py-3" type="submit">
+          Envoyer le message &nearrow;
+         </button>
+        </div>
+       </div>
+       <div class="alert alert-success mt-3 target-msg" id="merci" role="alert">
+        Merci pour votre message ! Ce formulaire est une d&eacute;monstration : aucun e-mail n'a &eacute;t&eacute; envoy&eacute;.
+       </div>
+      </form>
+     </div>
+    </div>
+   </section>
+  </main>
+  <footer class="footer">
+   <div class="container">
+    <div class="footer-grid">
+     <div class="footer-brand-block">
+      <a class="brand brand-lockup footer-lockup" href="index.html" aria-label="Atelier Nature, accueil">
+       <img src="assets/img/logo-botanique.png" alt="" class="brand-mark"/>
+       <span class="brand-name">atelier<span class="brand-dot">.</span>nature</span>
+      </a>
+      <p>Des soins essentiels inspirés par la nature, pour une routine beauté plus simple et plus consciente.</p>
+      <span class="footer-note">La beauté au naturel, tout simplement.</span>
+     </div>
+     <div class="footer-column">
+      <h2>Explorer</h2>
+      <a href="index.html">Accueil</a>
+      <a href="boutique.html">La boutique</a>
+      <a href="contact.html">Contact</a>
+     </div>
+     <div class="footer-column">
+      <h2>Besoin d'aide ?</h2>
+      <a href="contact.html">Conseils &amp; questions</a>
+      <a href="contact.html">Nous écrire</a>
+      <p>Du lundi au vendredi<br/>9h – 17h</p>
+     </div>
+     <div class="footer-column">
+      <h2>Nous contacter</h2>
+      <p>bonjour@ateliernature.example</p>
+      <p>Tunis, Tunisie</p>
+      <a href="contact.html" class="footer-contact-link">Parlons de votre routine <span aria-hidden="true">↗</span></a>
+     </div>
+    </div>
+    <div class="footer-bottom">
+     <small>&copy; 2026 Atelier Nature. Tous droits réservés.</small>
+     <small>Projet pédagogique HTML / CSS / Bootstrap</small>
+    </div>
+   </div>
+  </footer>
+ </body>
+</html>
